@@ -1,0 +1,114 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas fáciles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+    <h1>Matemáticas fáciles</h1>
+    <h2>¡Aprender matemáticas puede ser divertido!</h2>
+    <p>Bienvenidos a nuestra página educativa.</p>
+
+    <h2>Calculadora básica</h2>
+    <input type="number" id="numero1" placeholder="Primer número">
+    <input type="number" id="numero2" placeholder="Segundo número">
+
+    <br><br>
+
+    <button onclick="calcular('+')">Sumar</button>
+    <button onclick="calcular('-')">Restar</button>
+    <button onclick="calcular('*')">Multiplicar</button>
+    <button onclick="calcular('/')">Dividir</button>
+
+    <h3 id="resultado">Resultado:</h3>
+
+    <script>
+        function calcular(operacion) {
+            let a = Number(document.getElementById("numero1").value);
+            let b = Number(document.getElementById("numero2").value);
+            let resultado;
+
+            if (operacion === '+') {
+                resultado = a + b;
+            } else if (operacion === '-') {
+                resultado = a - b;
+            } else if (operacion === '*') {
+                resultado = a * b;
+            } else if (operacion === '/') {
+                resultado = b === 0 ? "No se puede dividir entre cero" : a / b;
+            }
+
+            document.getElementById("resultado").textContent =
+                "Resultado: " + resultado;
+        }
+    </script>
+
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Matemáticas fáciles</title>
+    <link rel="stylesheet" href="estilos.css">
+</head>
+<body>
+
+
+<h2>Calculadora de porcentajes</h2>
+
+<input type="number" id="cantidad" placeholder="Cantidad">
+<input type="number" id="porcentaje" placeholder="Porcentaje">
+
+<br><br>
+
+<button onclick="calcularPorcentaje()">Calcular porcentaje</button>
+
+<h3 id="resultadoPorcentaje">Resultado:</h3>
+
+<script>
+function calcularPorcentaje() {
+    let cantidad = Number(document.getElementById("cantidad").value);
+    let porcentaje = Number(document.getElementById("porcentaje").value);
+
+    let resultado = cantidad * porcentaje / 100;
+
+    document.getElementById("resultadoPorcentaje").textContent =
+        "Resultado: " + resultado;
+}
+</script>
+<section class="decoracion">
+    <h2>¡Explora el mundo de las matemáticas!</h2>
+
+    <div class="imagenes">
+        <div class="imagen">
+            <span>📐</span>
+            <p>Geometría</p>
+        </div>
+
+        <div class="imagen">
+            <span>🧮</span>
+            <p>Aritmética</p>
+        </div>
+
+        <div class="imagen">
+            <span>📊</span>
+            <p>Estadística</p>
+        </div>
+
+        <div class="imagen">
+            <span>📚</span>
+            <p>Aprendizaje</p>
+        </div>
+    </div>
+</section>
+
+<footer>
+    <p>Elaborada por: Yuriskiri</p>
+    <p>ENSM</p>
+    <p>Matemáticas fáciles © 2026</p>
+</footer>
+</body>
+</html>
